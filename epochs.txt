@@ -1,1 +1,1 @@
-epochs = 20 
+echo epochs = 20> epochs.txt
