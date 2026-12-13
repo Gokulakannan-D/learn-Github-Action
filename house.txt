@@ -1,1 +1,2 @@
-model = linear 
+model = linear
+target = price 
