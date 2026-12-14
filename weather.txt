@@ -1,1 +1,1 @@
-city = mumbai 
+wind = 10 km/h 
