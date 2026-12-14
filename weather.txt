@@ -1,1 +1,1 @@
-forecast = sunny 
+wind = 10 km/h 
