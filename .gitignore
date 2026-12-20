@@ -4,3 +4,10 @@ secret3.txt
 secret4.txt
 secret5.txt
 kannan.txt
+
+*.env
+*.csv
+*.pkl
+!sample_10_rows.csv
+
+outputs/
